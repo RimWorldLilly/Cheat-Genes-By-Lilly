@@ -1,5 +1,4 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-
 <ModMetaData>
 	<name>Cheat Genes By Lilly</name>
 	<author>Lilly</author>
@@ -16,9 +15,7 @@
 			<displayName>Biotech</displayName>
 		</li>
 	</modDependencies>
-	<description>
-
-from https://steamcommunity.com/sharedfiles/filedetails/?id=3820611279
+	<description>from https://steamcommunity.com/sharedfiles/filedetails/?id=3820611279
 
 Lilly Add
 - Carrying Capacity +9999
@@ -54,4 +51,5 @@ KNOWN ISSUES
 
 CREDITS
 Based on Cheat Genes by antisocialian. Updated for 1.7, reorganized and expanded by dunforgor.</description>
-<modVersion>1.0</modVersion></ModMetaData>
+	<modVersion>1.0</modVersion>
+</ModMetaData>
