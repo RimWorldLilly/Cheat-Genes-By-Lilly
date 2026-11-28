@@ -8,7 +8,6 @@
 		<biostatMet>0</biostatMet>
 		<biostatArc>0</biostatArc>
 	</GeneDef>
-	
 	<GeneDef Name="GeneCheatMisc" ParentName="GeneCheatBase" Abstract="True">
 		<displayCategory>Cheats-Misc</displayCategory>
 	</GeneDef>
@@ -24,8 +23,6 @@
 	<GeneDef Name="CheatsHediffGiversCannotGive" ParentName="GeneCheatBase" Abstract="True">
 		<displayCategory>Cheats-hediffGiversCannotGive</displayCategory>
 	</GeneDef>
-	
-	
 	<GeneDef ParentName="GeneCheatMisc">
 		<defName>CHT99</defName>
 		<label>Cheat 99</label>
@@ -36,7 +33,6 @@
 		<biostatMet>99</biostatMet>
 		<biostatArc>-99</biostatArc>
 	</GeneDef>
-	
 	<GeneDef ParentName="GeneCheatMisc">
 		<defName>CHT999</defName>
 		<label>Cheat 999</label>
@@ -47,7 +43,6 @@
 		<biostatMet>999</biostatMet>
 		<biostatArc>-999</biostatArc>
 	</GeneDef>
-	
 	<GeneDef ParentName="GeneCheatMisc">
 		<defName>CHT25</defName>
 		<label>Cheat 25</label>
@@ -58,7 +53,6 @@
 		<biostatMet>25</biostatMet>
 		<biostatArc>-25</biostatArc>
 	</GeneDef>
-	
 	<GeneDef ParentName="GeneCheatMisc">
 		<defName>CHT50</defName>
 		<label>Cheat 50</label>
@@ -69,7 +63,6 @@
 		<biostatMet>50</biostatMet>
 		<biostatArc>-50</biostatArc>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsPresets">
 		<defName>Speedster</defName>
 		<label>Speedster</label>
@@ -101,7 +94,6 @@
 			</li>
 		</capMods>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsPresets">
 		<defName>Strongman</defName>
 		<label>Strongman</label>
@@ -118,7 +110,6 @@
 			<StaggerDurationFactor>-1</StaggerDurationFactor>
 		</statOffsets>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsPresets">
 		<defName>Invulnerable</defName>
 		<label>Invulnerable</label>
@@ -205,8 +196,6 @@
 			<li>InfantIllness</li>
 		</makeImmuneTo>
 	</GeneDef>
-	
-	
 	<GeneDef ParentName="CheatsPresets">
 		<defName>God</defName>
 		<label>God</label>
@@ -390,7 +379,6 @@
 			<li>InfantIllness</li>
 		</makeImmuneTo>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsPresets">
 		<defName>Super_Duper_Psychic</defName>
 		<label>Super-Duper Psychic</label>
@@ -414,7 +402,6 @@
 			</li>
 		</capMods>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsPresets">
 		<defName>Super_Mech</defName>
 		<label>Technomancer</label>
@@ -433,7 +420,6 @@
 			<MechRepairSpeed>9</MechRepairSpeed>
 		</statOffsets>
 	</GeneDef>
-	
 	<GeneDef MayRequire="blackmarket420.kraltechindustries" ParentName="CheatsPresets">
 		<defName>Super_Kraltech</defName>
 		<label>Kraltech Nanite Resistant</label>
@@ -452,5 +438,5 @@
 			<RageVirusResistance MayRequire="blackmarket420.kraltechindustries">1</RageVirusResistance>
 			<RageVirusEnvironmentResistance MayRequire="blackmarket420.kraltechindustries">1</RageVirusEnvironmentResistance>
 		</statOffsets>
-	</GeneDef>	
+	</GeneDef>
 </Defs>
