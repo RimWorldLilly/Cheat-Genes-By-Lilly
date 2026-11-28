@@ -54,6 +54,22 @@
 <li>RoomSize</li><!-- 방 크기 욕구 비활성화 -->
 <li>Suppression</li><!-- 억압 욕구 비활성화 -->
 </disablesNeeds>
+
+<!-- 모든 기술 적성 +100 -->
+<aptitudes>
+<li><skill>Shooting</skill><level>100</level></li>
+<li><skill>Melee</skill><level>100</level></li>
+<li><skill>Construction</skill><level>100</level></li>
+<li><skill>Mining</skill><level>100</level></li>
+<li><skill>Cooking</skill><level>100</level></li>
+<li><skill>Plants</skill><level>100</level></li>
+<li><skill>Animals</skill><level>100</level></li>
+<li><skill>Crafting</skill><level>100</level></li>
+<li><skill>Artistic</skill><level>100</level></li>
+<li><skill>Medical</skill><level>100</level></li>
+<li><skill>Social</skill><level>100</level></li>
+<li><skill>Intellectual</skill><level>100</level></li>
+</aptitudes>
 <statOffsets>
 <!-- 이동, 운반, 여행 및 함정 관련 능력치 -->
 <MoveSpeed>99</MoveSpeed><!-- 이동 속도 대폭 증가 -->
