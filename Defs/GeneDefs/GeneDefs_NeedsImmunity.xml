@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	
 	<GeneDef ParentName="CheatsDisablesNeeds">
 		<defName>RestImmunity</defName>
 		<label>No Rest Need</label>
@@ -11,7 +10,6 @@
 			<li>Rest</li>
 		</disablesNeeds>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsDisablesNeeds">
 		<defName>FoodImmunity</defName>
 		<label>No Food Need</label>
@@ -22,7 +20,6 @@
 			<li>Food</li>
 		</disablesNeeds>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsDisablesNeeds">
 		<defName>JoyImmunity</defName>
 		<label>No Joy Need</label>
@@ -33,7 +30,6 @@
 			<li>Joy</li>
 		</disablesNeeds>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsDisablesNeeds">
 		<defName>BeautyImmunity</defName>
 		<label>No Beauty Need</label>
@@ -44,7 +40,6 @@
 			<li>Beauty</li>
 		</disablesNeeds>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsDisablesNeeds">
 		<defName>ComfortImmunity</defName>
 		<label>No Comfort Need</label>
@@ -55,7 +50,6 @@
 			<li>Comfort</li>
 		</disablesNeeds>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsDisablesNeeds">
 		<defName>OutdoorsImmunity</defName>
 		<label>No Outdoors Need</label>
@@ -66,7 +60,6 @@
 			<li>Outdoors</li>
 		</disablesNeeds>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsDisablesNeeds">
 		<defName>IndoorsImmunity</defName>
 		<label>No Indoors Need</label>
@@ -77,7 +70,6 @@
 			<li>Indoors</li>
 		</disablesNeeds>
 	</GeneDef>
-	
 	<GeneDef MayRequire="Ludeon.RimWorld.Ideology" ParentName="CheatsDisablesNeeds">
 		<defName>DrugDesireImmunity</defName>
 		<label>No Drug Desire Need</label>
@@ -88,7 +80,6 @@
 			<li>DrugDesire</li>
 		</disablesNeeds>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsDisablesNeeds">
 		<defName>RoomSizeImmunity</defName>
 		<label>No Room Size Need</label>
@@ -99,7 +90,6 @@
 			<li>RoomSize</li>
 		</disablesNeeds>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsDisablesNeeds">
 		<defName>DeathrestImmunity</defName>
 		<label>No Deathrest Need</label>
@@ -110,7 +100,6 @@
 			<li>Deathrest</li>
 		</disablesNeeds>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsDisablesNeeds">
 		<defName>KillThirstImmunity</defName>
 		<label>No Kill Thirst Need</label>
@@ -121,7 +110,6 @@
 			<li>KillThirst</li>
 		</disablesNeeds>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsDisablesNeeds">
 		<defName>LearningImmunity</defName>
 		<label>No Learning Need</label>
@@ -132,7 +120,6 @@
 			<li>Learning</li>
 		</disablesNeeds>
 	</GeneDef>
-	
 	<GeneDef ParentName="CheatsDisablesNeeds">
 		<defName>PlayImmunity</defName>
 		<label>No Play Need</label>
@@ -143,7 +130,6 @@
 			<li>Play</li>
 		</disablesNeeds>
 	</GeneDef>
-	
 	<GeneDef MayRequire="Ludeon.RimWorld.Ideology" ParentName="CheatsDisablesNeeds">
 		<defName>SuppressionImmunity</defName>
 		<label>No Suppression Need</label>
@@ -154,6 +140,5 @@
 			<li>Suppression</li>
 		</disablesNeeds>
 	</GeneDef>
-	
 	<!-- More Needs may be available to do this with, there was an entry i'd done and then commented out for Food need being removed as well, so I don't know what else would work and what wouldn't work -->
 </Defs>
