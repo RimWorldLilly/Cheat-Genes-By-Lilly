@@ -7,8 +7,10 @@
 		<descriptionShort>Lilly Xenotype</descriptionShort>
 		<iconPath>UI/Icons/Xenotypes/Baseliner</iconPath>
 		<inheritable>false</inheritable>
+        <!-- 아래 태그를 추가하면 외부 세력(적)으로 자연 스폰되지 않습니다 -->
+        <factionless>true</factionless>
 		<genes>
-			<li>god2</li>
+			<li>God2</li>
 		</genes>
 	</XenotypeDef>
 	<GeneTemplateDef ParentName="GeneAptitudeBase">
