@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 	<!-- Single-stat cheat genes, grouped by category. defNames are kept as-is so old saves still load; the labels show the real value. -->
-
 	<GeneDef ParentName="CheatsStatOffsets">
 		<defName>CarryingCapacity9</defName>
 		<label>Carrying Capacity +9</label>
@@ -13,7 +12,6 @@
 			<CarryingCapacity>9</CarryingCapacity>
 		</statOffsets>
 	</GeneDef>
-
 	<GeneDef ParentName="CheatsStatOffsets">
 		<defName>CarryingCapacity999</defName>
 		<label>Carrying Capacity +999</label>
@@ -25,7 +23,6 @@
 			<CarryingCapacity>999</CarryingCapacity>
 		</statOffsets>
 	</GeneDef>
-
 	<GeneDef ParentName="CheatsStatOffsets">
 		<defName>CarryingCapacity9999</defName>
 		<label>Carrying Capacity +9999</label>
@@ -37,7 +34,6 @@
 			<CarryingCapacity>9999</CarryingCapacity>
 		</statOffsets>
 	</GeneDef>
-
 	<GeneDef ParentName="CheatsStatOffsets">
 		<defName>Ancot_ExtraCaravanCarryCapacity9</defName>
 		<label>Caravan Carrying Capacity +9</label>
@@ -49,7 +45,6 @@
 			<Ancot_ExtraCaravanCarryCapacity>9</Ancot_ExtraCaravanCarryCapacity>
 		</statOffsets>
 	</GeneDef>
-
 	<GeneDef ParentName="CheatsStatOffsets">
 		<defName>Ancot_ExtraCaravanCarryCapacity99</defName>
 		<label>Caravan Carrying Capacity +99</label>
@@ -61,7 +56,6 @@
 			<Ancot_ExtraCaravanCarryCapacity>99</Ancot_ExtraCaravanCarryCapacity>
 		</statOffsets>
 	</GeneDef>
-
 	<GeneDef ParentName="CheatsStatOffsets">
 		<defName>Ancot_ExtraCaravanCarryCapacity999</defName>
 		<label>Caravan Carrying Capacity +999</label>
@@ -73,7 +67,6 @@
 			<Ancot_ExtraCaravanCarryCapacity>999</Ancot_ExtraCaravanCarryCapacity>
 		</statOffsets>
 	</GeneDef>
-
 	<GeneDef ParentName="CheatsStatOffsets">
 		<defName>Ancot_ExtraCaravanCarryCapacity9999</defName>
 		<label>Caravan Carrying Capacity +9999</label>
@@ -85,6 +78,4 @@
 			<Ancot_ExtraCaravanCarryCapacity>9999</Ancot_ExtraCaravanCarryCapacity>
 		</statOffsets>
 	</GeneDef>
-
-
 </Defs>
