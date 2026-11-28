@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
+  <XenotypeDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>LillyXenotype</defName>
+    <label>Lilly Xenotype</label>
+    <description>Lilly Xenotype</description>
+    <descriptionShort>Lilly Xenotype</descriptionShort>
+    <iconPath>UI/Icons/Xenotypes/Baseliner</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>god2</li>
+    </genes>
+  </XenotypeDef>
+
+<GeneTemplateDef ParentName="GeneAptitudeBase">
+<defName>AptitudeLilly</defName>
+<label>Lilly {0}</label>
+<description>The carrier's aptitude in {0} is increased by 100. Aptitude acts like an offset on skill level. Additionally, one level of passion is added to {0}.</description>
+<iconPath>UI/Icons/Genes/Skills/{0}/Remarkable</iconPath>
+<aptitudeOffset>100</aptitudeOffset>
+<passionModType>AddOneLevel</passionModType>
+<displayOrderOffset>31</displayOrderOffset>
+<biostatCpx>0</biostatCpx>
+<biostatMet>0</biostatMet>
+</GeneTemplateDef>
+
+
 <ThoughtDef>
 <defName>MoodOffsetVeryHappy1000</defName>
 <workerClass>ThoughtWorker_AlwaysActive</workerClass>
@@ -24,6 +49,10 @@
 <description>Combines this mod's cheat effects. Offensive combat bonuses are listed in comments and disabled.</description><!-- 효과 요약 -->
 <iconPath>Genes/Icons/cheat</iconPath><!-- 유전자 아이콘 경로 -->
 <displayOrderInCategory>0</displayOrderInCategory><!-- 카테고리 표시 순서 -->
+  <!-- 적이 절대 들고 나오지 못하게 막는 핵심 설정 -->
+  <selectionWeight>0</selectionWeight>
+  <canGenerateInGeneSet>false</canGenerateInGeneSet>
+
 <biostatCpx>-999</biostatCpx><!-- 복잡도 999 감소 -->
 <biostatMet>999</biostatMet><!-- 대사 효율 999 증가 -->
 <biostatArc>-999</biostatArc><!-- 아키테 캡슐 비용 999 감소 -->
@@ -55,21 +84,22 @@
 <li>Suppression</li><!-- 억압 욕구 비활성화 -->
 </disablesNeeds>
 
-<!-- 모든 기술 적성 +100 -->
+<!-- 12개 모든 기술 적성(Aptitude) 일괄 부여 -->
 <aptitudes>
-<li><skill>Shooting</skill><level>100</level></li>
-<li><skill>Melee</skill><level>100</level></li>
-<li><skill>Construction</skill><level>100</level></li>
-<li><skill>Mining</skill><level>100</level></li>
-<li><skill>Cooking</skill><level>100</level></li>
-<li><skill>Plants</skill><level>100</level></li>
-<li><skill>Animals</skill><level>100</level></li>
-<li><skill>Crafting</skill><level>100</level></li>
-<li><skill>Artistic</skill><level>100</level></li>
-<li><skill>Medical</skill><level>100</level></li>
-<li><skill>Social</skill><level>100</level></li>
-<li><skill>Intellectual</skill><level>100</level></li>
+<Shooting>20</Shooting>         <!-- 사격 -->
+<Melee>20</Melee>               <!-- 격투 -->
+<Construction>20</Construction> <!-- 건설 -->
+<Mining>20</Mining>             <!-- 채굴 -->
+<Cooking>20</Cooking>           <!-- 조리 -->
+<Plants>20</Plants>             <!-- 원예 -->
+<Animals>20</Animals>           <!-- 조련 -->
+<Crafting>20</Crafting>         <!-- 제작 -->
+<Artistic>20</Artistic>         <!-- 예술 -->
+<Medicine>20</Medicine>         <!-- 의학 -->
+<Social>20</Social>             <!-- 사교 -->
+<Intellectual>20</Intellectual> <!-- 연구 -->
 </aptitudes>
+
 <statOffsets>
 <!-- 이동, 운반, 여행 및 함정 관련 능력치 -->
 <MoveSpeed>99</MoveSpeed><!-- 이동 속도 대폭 증가 -->
