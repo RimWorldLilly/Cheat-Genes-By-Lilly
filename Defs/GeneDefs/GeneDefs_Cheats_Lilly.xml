@@ -366,7 +366,7 @@
 			<RageVirusEnvironmentResistance MayRequire="blackmarket420.kraltechindustries">9</RageVirusEnvironmentResistance>
 			<!-- 환경 분노 바이러스 저항 증가 -->
 			<!-- 초능력, 헤모젠 및 이념 관련 효과 -->
-			<PsychicSensitivity>9</PsychicSensitivity>
+			<!-- <PsychicSensitivity>9</PsychicSensitivity> -->
 			<!-- 초능력 민감도 증가 -->
 			<MeditationFocusGain>9</MeditationFocusGain>
 			<!-- 명상 초점 획득 증가 -->
