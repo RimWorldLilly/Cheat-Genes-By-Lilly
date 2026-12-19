@@ -218,33 +218,33 @@
 			<!-- 벽 다듬기 속도 증가 -->
 			<MedicalOperationSpeed>9</MedicalOperationSpeed>
 			<!-- 의료 작업 속도 증가 -->
-			<MedicalSurgerySuccessChance>9</MedicalSurgerySuccessChance>
+			<MedicalSurgerySuccessChance>1</MedicalSurgerySuccessChance>
 			<!-- 수술 성공 확률 증가 -->
-			<MedicalTendQuality>9</MedicalTendQuality>
+			<MedicalTendQuality>1</MedicalTendQuality>
 			<!-- 치료 품질 증가 -->
-			<MedicalTendSpeed>9</MedicalTendSpeed>
+			<MedicalTendSpeed>1</MedicalTendSpeed>
 			<!-- 치료 속도 증가 -->
-			<SubcoreEncodingSpeed>9</SubcoreEncodingSpeed>
+			<SubcoreEncodingSpeed>1</SubcoreEncodingSpeed>
 			<!-- 서브코어 인코딩 속도 증가 -->
-			<WorkSpeedGlobalOffsetMech>9</WorkSpeedGlobalOffsetMech>
+			<WorkSpeedGlobalOffsetMech>1</WorkSpeedGlobalOffsetMech>
 			<!-- 메카노이드 작업 속도 증가 -->
-			<MechBandwidth>9</MechBandwidth>
+			<MechBandwidth>1</MechBandwidth>
 			<!-- 메카노이드 대역폭 증가 -->
-			<MechControlGroups>9</MechControlGroups>
+			<MechControlGroups>1</MechControlGroups>
 			<!-- 메카노이드 제어 그룹 증가 -->
-			<MechRemoteRepairDistance>9</MechRemoteRepairDistance>
+			<MechRemoteRepairDistance>1</MechRemoteRepairDistance>
 			<!-- 원격 수리 거리 증가 -->
-			<MechFormingSpeed>9</MechFormingSpeed>
+			<MechFormingSpeed>1</MechFormingSpeed>
 			<!-- 메카노이드 형성 속도 증가 -->
-			<MechRemoteShieldDistance>9</MechRemoteShieldDistance>
+			<MechRemoteShieldDistance>1</MechRemoteShieldDistance>
 			<!-- 원격 보호막 거리 증가 -->
-			<MechRemoteShieldEnergy>9</MechRemoteShieldEnergy>
+			<MechRemoteShieldEnergy>1</MechRemoteShieldEnergy>
 			<!-- 원격 보호막 에너지 증가 -->
-			<MechRepairSpeed>9</MechRepairSpeed>
+			<MechRepairSpeed>1</MechRepairSpeed>
 			<!-- 메카노이드 수리 속도 증가 -->
-			<TweaksGalore_StonecuttingSpeed MayRequire="neronix17.tweaksgalore">9</TweaksGalore_StonecuttingSpeed>
+			<TweaksGalore_StonecuttingSpeed MayRequire="neronix17.tweaksgalore">1</TweaksGalore_StonecuttingSpeed>
 			<!-- 석재 가공 속도 증가 -->
-			<VBE_WritingSpeed MayRequire="vanillaexpanded.vbookse">9</VBE_WritingSpeed>
+			<VBE_WritingSpeed MayRequire="vanillaexpanded.vbookse">1</VBE_WritingSpeed>
 			<!-- 글쓰기 속도 증가 -->
 			<!-- 자원 생산량, 동물 조련 및 거래 보너스 -->
 			<!-- <AnimalGatherYield>9</AnimalGatherYield>   -->
@@ -272,52 +272,52 @@
 			<!-- <NegotiationAbility>9</NegotiationAbility>협상 능력 증가 -->
 			<!-- <TradePriceImprovement>9</TradePriceImprovement>거래 가격 개선 -->
 			<!-- 학습, 사회 활동 및 환경 관련 효과 -->
-			<TameAnimalChance>9</TameAnimalChance>
+			<TameAnimalChance>1</TameAnimalChance>
 			<!-- 동물 길들이기 확률 증가 -->
-			<TrainAnimalChance>9</TrainAnimalChance>
+			<TrainAnimalChance>1</TrainAnimalChance>
 			<!-- 동물 훈련 확률 증가 -->
-			<AnimalsLearningFactor>9</AnimalsLearningFactor>
+			<AnimalsLearningFactor>1</AnimalsLearningFactor>
 			<!-- 동물 학습 속도 증가 -->
-			<GlobalLearningFactor>9</GlobalLearningFactor>
+			<GlobalLearningFactor>1</GlobalLearningFactor>
 			<!-- 전반 학습 속도 증가 -->
-			<LearningRateFactor>9</LearningRateFactor>
+			<LearningRateFactor>1</LearningRateFactor>
 			<!-- 학습 속도 배율 증가 -->
-			<SocialIdeoSpreadFrequencyFactor>9</SocialIdeoSpreadFrequencyFactor>
+			<SocialIdeoSpreadFrequencyFactor>1</SocialIdeoSpreadFrequencyFactor>
 			<!-- 이념 전파 빈도 증가 -->
-			<SocialImpact>9</SocialImpact>
+			<SocialImpact>1</SocialImpact>
 			<!-- 사회적 영향력 증가 -->
-			<PawnBeauty>9</PawnBeauty>
+			<PawnBeauty>10</PawnBeauty>
 			<!-- 외모 매력 증가 -->
 			<Wildness>-1</Wildness>
 			<!-- 야생성 감소 -->
 			<FilthRate>-1</FilthRate>
 			<!-- 오물 발생 감소 -->
-			<ArrestSuccessChance>9</ArrestSuccessChance>
+			<ArrestSuccessChance>1</ArrestSuccessChance>
 			<!-- 체포 성공 확률 증가 -->
 			<!-- <BondAnimalChanceFactor>9</BondAnimalChanceFactor> -->
 			<!-- 동물 유대 확률 증가 -->
 			<SlaveSuppressionFallRate>-1</SlaveSuppressionFallRate>
 			<!-- 노예 억압 감소 속도 감소 -->
-			<SuppressionPower>9</SuppressionPower>
+			<SuppressionPower>1</SuppressionPower>
 			<!-- 억압 능력 증가 -->
-			<HuntingStealth>9</HuntingStealth>
+			<HuntingStealth>1</HuntingStealth>
 			<!-- 사냥 은폐 증가 -->
 			<JoyFallRateFactor>-1</JoyFallRateFactor>
 			<!-- 오락 감소 속도 감소 -->
-			<ActivitySuppressionRate MayRequire="Ludeon.RimWorld.Anomaly">9</ActivitySuppressionRate>
+			<ActivitySuppressionRate MayRequire="Ludeon.RimWorld.Anomaly">1</ActivitySuppressionRate>
 			<!-- 이상현상 활동 억제 증가 -->
-			<MinimumContainmentStrength>99</MinimumContainmentStrength>
+			<MinimumContainmentStrength>1</MinimumContainmentStrength>
 			<!-- 최소 격리 강도 증가 -->
 			<!-- 방어, 건강, 대사 및 온도 관련 보너스 -->
 			<IncomingDamageFactor>-1</IncomingDamageFactor>
 			<!-- 받는 피해 제거 -->
-			<InjuryHealingFactor>9</InjuryHealingFactor>
+			<InjuryHealingFactor>1</InjuryHealingFactor>
 			<!-- 부상 회복 속도 증가 -->
-			<ImmunityGainSpeed>9</ImmunityGainSpeed>
+			<ImmunityGainSpeed>1</ImmunityGainSpeed>
 			<!-- 질병 면역 획득 속도 증가 -->
-			<PainShockThreshold>9</PainShockThreshold>
+			<PainShockThreshold>1</PainShockThreshold>
 			<!-- 고통 쇼크 한계 증가 -->
-			<LifespanFactor>9</LifespanFactor>
+			<LifespanFactor>100</LifespanFactor>
 			<!-- 수명 증가 -->
 			<ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
 			<!-- 독성 환경 저항 최대화 -->
@@ -325,62 +325,62 @@
 			<!-- 인화성 제거 -->
 			<FoodPoisonChance>-1</FoodPoisonChance>
 			<!-- 식중독 확률 제거 -->
-			<ComfyTemperatureMin>-99</ComfyTemperatureMin>
+			<ComfyTemperatureMin>-100</ComfyTemperatureMin>
 			<!-- 쾌적 온도 하한 감소 -->
-			<ComfyTemperatureMax>99</ComfyTemperatureMax>
+			<ComfyTemperatureMax>100</ComfyTemperatureMax>
 			<!-- 쾌적 온도 상한 증가 -->
-			<ArmorRating_Blunt>9</ArmorRating_Blunt>
+			<ArmorRating_Blunt>1</ArmorRating_Blunt>
 			<!-- 둔상 방어력 증가 -->
-			<ArmorRating_Heat>9</ArmorRating_Heat>
+			<ArmorRating_Heat>1</ArmorRating_Heat>
 			<!-- 열 방어력 증가 -->
-			<ArmorRating_Sharp>9</ArmorRating_Sharp>
+			<ArmorRating_Sharp>1</ArmorRating_Sharp>
 			<!-- 날카로운 공격 방어력 증가 -->
-			<EMPResistance>9</EMPResistance>
+			<EMPResistance>1</EMPResistance>
 			<!-- EMP 저항 증가 -->
 			<!-- <Fertility MayRequire="Ludeon.RimWorld.Biotech">9</Fertility> -->
 			<!-- 수정률 증가 -->
-			<EatingSpeed>9</EatingSpeed>
+			<EatingSpeed>1</EatingSpeed>
 			<!-- 식사 속도 증가 -->
-			<RawNutritionFactor MayRequire="Ludeon.RimWorld.Biotech">9</RawNutritionFactor>
+			<RawNutritionFactor MayRequire="Ludeon.RimWorld.Biotech">1</RawNutritionFactor>
 			<!-- 날것 영양 효율 증가 -->
-			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">9</VacuumResistance>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">1</VacuumResistance>
 			<!-- 진공 저항 증가 -->
-			<HeatNullNaniteResistance MayRequire="blackmarket420.kraltechindustries">9</HeatNullNaniteResistance>
+			<HeatNullNaniteResistance MayRequire="blackmarket420.kraltechindustries">1</HeatNullNaniteResistance>
 			<!-- 열 나노머신 저항 증가 -->
-			<HeatNullNaniteEnvironmentResistance MayRequire="blackmarket420.kraltechindustries">9</HeatNullNaniteEnvironmentResistance>
+			<HeatNullNaniteEnvironmentResistance MayRequire="blackmarket420.kraltechindustries">1</HeatNullNaniteEnvironmentResistance>
 			<!-- 환경 열 나노머신 저항 증가 -->
-			<ColdNullNaniteResistance MayRequire="blackmarket420.kraltechindustries">9</ColdNullNaniteResistance>
+			<ColdNullNaniteResistance MayRequire="blackmarket420.kraltechindustries">1</ColdNullNaniteResistance>
 			<!-- 냉기 나노머신 저항 증가 -->
-			<ColdNullNaniteEnvironmentResistance MayRequire="blackmarket420.kraltechindustries">9</ColdNullNaniteEnvironmentResistance>
+			<ColdNullNaniteEnvironmentResistance MayRequire="blackmarket420.kraltechindustries">1</ColdNullNaniteEnvironmentResistance>
 			<!-- 환경 냉기 나노머신 저항 증가 -->
-			<RadiationResistance MayRequire="blackmarket420.kraltechindustries">9</RadiationResistance>
+			<RadiationResistance MayRequire="blackmarket420.kraltechindustries">1</RadiationResistance>
 			<!-- 방사능 저항 증가 -->
-			<RadiationEnvironmentResistance MayRequire="blackmarket420.kraltechindustries">9</RadiationEnvironmentResistance>
+			<RadiationEnvironmentResistance MayRequire="blackmarket420.kraltechindustries">1</RadiationEnvironmentResistance>
 			<!-- 환경 방사능 저항 증가 -->
-			<AntiOrgToxinResistance MayRequire="blackmarket420.kraltechindustries">9</AntiOrgToxinResistance>
+			<AntiOrgToxinResistance MayRequire="blackmarket420.kraltechindustries">1</AntiOrgToxinResistance>
 			<!-- 유기체 독소 저항 증가 -->
-			<AntiOrgToxinEnvironmentResistance MayRequire="blackmarket420.kraltechindustries">9</AntiOrgToxinEnvironmentResistance>
+			<AntiOrgToxinEnvironmentResistance MayRequire="blackmarket420.kraltechindustries">1</AntiOrgToxinEnvironmentResistance>
 			<!-- 환경 유기체 독소 저항 증가 -->
-			<RageVirusResistance MayRequire="blackmarket420.kraltechindustries">9</RageVirusResistance>
+			<RageVirusResistance MayRequire="blackmarket420.kraltechindustries">1</RageVirusResistance>
 			<!-- 분노 바이러스 저항 증가 -->
-			<RageVirusEnvironmentResistance MayRequire="blackmarket420.kraltechindustries">9</RageVirusEnvironmentResistance>
+			<RageVirusEnvironmentResistance MayRequire="blackmarket420.kraltechindustries">1</RageVirusEnvironmentResistance>
 			<!-- 환경 분노 바이러스 저항 증가 -->
 			<!-- 초능력, 헤모젠 및 이념 관련 효과 -->
 			<!-- <PsychicSensitivity>9</PsychicSensitivity> -->
 			<!-- 초능력 민감도 증가 -->
-			<MeditationFocusGain>9</MeditationFocusGain>
+			<MeditationFocusGain>1</MeditationFocusGain>
 			<!-- 명상 초점 획득 증가 -->
-			<MeditationPlantGrowthOffset>9</MeditationPlantGrowthOffset>
+			<MeditationPlantGrowthOffset>1</MeditationPlantGrowthOffset>
 			<!-- 명상 식물 성장 효과 증가 -->
-			<PsychicEntropyRecoveryRate>9</PsychicEntropyRecoveryRate>
+			<PsychicEntropyRecoveryRate>1</PsychicEntropyRecoveryRate>
 			<!-- 초능력 엔트로피 회복 증가 -->
 			<PsychicEntropyGain>-1</PsychicEntropyGain>
 			<!-- 엔트로피 획득 제거 -->
-			<PsychicEntropyMax>9</PsychicEntropyMax>
+			<PsychicEntropyMax>1</PsychicEntropyMax>
 			<!-- 최대 엔트로피 증가 -->
 			<MentalBreakThreshold>-1</MentalBreakThreshold>
 			<!-- 정신붕괴 임계값 제거 -->
-			<PsychicRitualQualityOffset MayRequire="Ludeon.RimWorld.Anomaly">9</PsychicRitualQualityOffset>
+			<PsychicRitualQualityOffset MayRequire="Ludeon.RimWorld.Anomaly">1</PsychicRitualQualityOffset>
 			<!-- 초능력 의식 품질 증가 -->
 			<VPE_PsyfocusCostFactor MayRequire="vanillaexpanded.vpsycastse">-1</VPE_PsyfocusCostFactor>
 			<!-- 초점 비용 제거 -->
@@ -388,55 +388,55 @@
 			<!-- 최소 엔트로피 감소 -->
 			<RestFallRateFactor>-1</RestFallRateFactor>
 			<!-- 휴식 감소 속도 제거 -->
-			<RestRateMultiplier>9</RestRateMultiplier>
+			<RestRateMultiplier>1</RestRateMultiplier>
 			<!-- 휴식 회복 속도 증가 -->
-			<HemogenGainFactor>9</HemogenGainFactor>
+			<HemogenGainFactor>1</HemogenGainFactor>
 			<!-- 헤모젠 획득 증가 -->
-			<EntityStudyRate MayRequire="Ludeon.RimWorld.Anomaly">9</EntityStudyRate>
+			<EntityStudyRate MayRequire="Ludeon.RimWorld.Anomaly">1</EntityStudyRate>
 			<!-- 개체 연구 속도 증가 -->
-			<StudyEfficiency MayRequire="Ludeon.RimWorld.Anomaly">9</StudyEfficiency>
+			<StudyEfficiency MayRequire="Ludeon.RimWorld.Anomaly">1</StudyEfficiency>
 			<!-- 연구 효율 증가 -->
 			<CertaintyLossFactor MayRequire="Ludeon.RimWorld.Ideology">-1</CertaintyLossFactor>
 			<!-- 확신도 감소 제거 -->
 			<!-- 선택형 바닐라 익스팬디드 음식 및 낚시 효과 -->
-			<VCE_FoodImprovementChance MayRequire="vanillaexpanded.vcooke">9</VCE_FoodImprovementChance>
+			<VCE_FoodImprovementChance MayRequire="vanillaexpanded.vcooke">1</VCE_FoodImprovementChance>
 			<!-- 음식 개선 확률 증가 -->
-			<VCEF_FishingLuckOffset MayRequire="vanillaexpanded.vcef">9</VCEF_FishingLuckOffset>
+			<VCEF_FishingLuckOffset MayRequire="vanillaexpanded.vcef">1</VCEF_FishingLuckOffset>
 			<!-- 낚시 행운 증가 -->
-			<VCEF_FoodCondimentChance MayRequire="vanillaexpanded.vcooke">9</VCEF_FoodCondimentChance>
+			<VCEF_FoodCondimentChance MayRequire="vanillaexpanded.vcooke">1</VCEF_FoodCondimentChance>
 			<!-- 음식 양념 확률 증가 -->
 			<!-- 공격 관련 능력치: 참고용으로 포함했으며 현재 비활성화됨 -->
 			<!-- <MeleeDamageFactor>9</MeleeDamageFactor> -->
 			<!-- 근접 공격 피해량 증가, 비활성 -->
-			<MeleeArmorPenetration>9</MeleeArmorPenetration>
+			<MeleeArmorPenetration>1</MeleeArmorPenetration>
 			<!-- 근접 방어 관통 증가, 비활성 -->
-			<MeleeHitChance>9</MeleeHitChance>
+			<MeleeHitChance>1</MeleeHitChance>
 			<!-- 근접 명중률 증가, 비활성 -->
-			<MeleeHitChanceIndoorsLitOffset>9</MeleeHitChanceIndoorsLitOffset>
+			<MeleeHitChanceIndoorsLitOffset>1</MeleeHitChanceIndoorsLitOffset>
 			<!-- 실내 밝은 곳 근접 명중 보정, 비활성 -->
-			<MeleeHitChanceOutdoorsDarkOffset>9</MeleeHitChanceOutdoorsDarkOffset>
+			<MeleeHitChanceOutdoorsDarkOffset>1</MeleeHitChanceOutdoorsDarkOffset>
 			<!-- 야외 어두운 곳 근접 명중 보정, 비활성 -->
 			<!-- <MeleeCooldownFactor>-0.75</MeleeCooldownFactor> -->
 			<!-- 근접 공격 대기시간 감소, 비활성 -->
 			<!-- <AimingDelayFactor>-1</AimingDelayFactor> -->
 			<!-- 조준 지연 제거, 비활성 -->
-			<ShootingAccuracyFactor_Long>9</ShootingAccuracyFactor_Long>
+			<ShootingAccuracyFactor_Long>1</ShootingAccuracyFactor_Long>
 			<!-- 장거리 사격 정확도 증가, 비활성 -->
-			<ShootingAccuracyFactor_Medium>9</ShootingAccuracyFactor_Medium>
+			<ShootingAccuracyFactor_Medium>1</ShootingAccuracyFactor_Medium>
 			<!-- 중거리 사격 정확도 증가, 비활성 -->
-			<ShootingAccuracyFactor_Short>9</ShootingAccuracyFactor_Short>
+			<ShootingAccuracyFactor_Short>1</ShootingAccuracyFactor_Short>
 			<!-- 단거리 사격 정확도 증가, 비활성 -->
-			<ShootingAccuracyFactor_Touch>9</ShootingAccuracyFactor_Touch>
+			<ShootingAccuracyFactor_Touch>1</ShootingAccuracyFactor_Touch>
 			<!-- 접촉 거리 사격 정확도 증가, 비활성 -->
-			<ShootingAccuracyIndoorsDarkOffset>9</ShootingAccuracyIndoorsDarkOffset>
+			<ShootingAccuracyIndoorsDarkOffset>1</ShootingAccuracyIndoorsDarkOffset>
 			<!-- 실내 어둠 사격 보정, 비활성 -->
-			<ShootingAccuracyIndoorsLitOffset>9</ShootingAccuracyIndoorsLitOffset>
+			<ShootingAccuracyIndoorsLitOffset>1</ShootingAccuracyIndoorsLitOffset>
 			<!-- 실내 밝음 사격 보정, 비활성 -->
-			<ShootingAccuracyOutdoorsDarkOffset>9</ShootingAccuracyOutdoorsDarkOffset>
+			<ShootingAccuracyOutdoorsDarkOffset>1</ShootingAccuracyOutdoorsDarkOffset>
 			<!-- 야외 어둠 사격 보정, 비활성 -->
-			<ShootingAccuracyOutdoorsLitOffset>9</ShootingAccuracyOutdoorsLitOffset>
+			<ShootingAccuracyOutdoorsLitOffset>1</ShootingAccuracyOutdoorsLitOffset>
 			<!-- 야외 밝음 사격 보정, 비활성 -->
-			<ShootingAccuracyPawn>9</ShootingAccuracyPawn>
+			<ShootingAccuracyPawn>1</ShootingAccuracyPawn>
 			<!-- 사격 정확도 증가, 비활성 -->
 			<MortarMissRadiusFactor>-1</MortarMissRadiusFactor>
 			<!-- 박격포 빗나감 반경 감소, 비활성 -->
@@ -449,15 +449,15 @@
 			<!-- <VEF_RangeAttackSpeedFactor MayRequire="oskarpotocki.vanillafactionsexpanded.core">9</VEF_RangeAttackSpeedFactor> -->
 			<!-- VEF 원거리 공격 속도 증가, 비활성 -->
 			<!-- 방어 목적의 전투 능력치는 활성 상태 -->
-			<MeleeDodgeChance>9</MeleeDodgeChance>
+			<MeleeDodgeChance>1</MeleeDodgeChance>
 			<!-- 근접 회피 확률 증가 -->
-			<MeleeDodgeChanceIndoorsDarkOffset>9</MeleeDodgeChanceIndoorsDarkOffset>
+			<MeleeDodgeChanceIndoorsDarkOffset>1</MeleeDodgeChanceIndoorsDarkOffset>
 			<!-- 실내 어둠 회피 보정 -->
-			<MeleeDodgeChanceIndoorsLitOffset>9</MeleeDodgeChanceIndoorsLitOffset>
+			<MeleeDodgeChanceIndoorsLitOffset>1</MeleeDodgeChanceIndoorsLitOffset>
 			<!-- 실내 밝음 회피 보정 -->
-			<MeleeDodgeChanceOutdoorsDarkOffset>9</MeleeDodgeChanceOutdoorsDarkOffset>
+			<MeleeDodgeChanceOutdoorsDarkOffset>1</MeleeDodgeChanceOutdoorsDarkOffset>
 			<!-- 야외 어둠 회피 보정 -->
-			<MeleeDodgeChanceOutdoorsLitOffset>9</MeleeDodgeChanceOutdoorsLitOffset>
+			<MeleeDodgeChanceOutdoorsLitOffset>1</MeleeDodgeChanceOutdoorsLitOffset>
 			<!-- 야외 밝음 회피 보정 -->
 			<StaggerDurationFactor>-1</StaggerDurationFactor>
 			<!-- 경직 시간 제거 -->
@@ -466,57 +466,57 @@
 		<capMods>
 			<li>
 				<capacity>Consciousness</capacity>
-				<offset>9</offset>
+				<offset>1</offset>
 			</li>
 			<!-- 의식 능력 증가 -->
 			<li>
 				<capacity>Moving</capacity>
-				<offset>9</offset>
+				<offset>1</offset>
 			</li>
 			<!-- 이동 능력 대폭 증가 -->
 			<li>
 				<capacity>Manipulation</capacity>
-				<offset>9</offset>
+				<offset>1</offset>
 			</li>
 			<!-- 조작 능력 증가 -->
 			<li>
 				<capacity>Talking</capacity>
-				<offset>9</offset>
+				<offset>1</offset>
 			</li>
 			<!-- 대화 능력 증가 -->
 			<li>
 				<capacity>Eating</capacity>
-				<offset>9</offset>
+				<offset>1</offset>
 			</li>
 			<!-- 섭식 능력 증가 -->
 			<li>
 				<capacity>Sight</capacity>
-				<offset>9</offset>
+				<offset>1</offset>
 			</li>
 			<!-- 시각 능력 증가 -->
 			<li>
 				<capacity>Hearing</capacity>
-				<offset>9</offset>
+				<offset>1</offset>
 			</li>
 			<!-- 청각 능력 증가 -->
 			<li>
 				<capacity>Breathing</capacity>
-				<offset>9</offset>
+				<offset>1</offset>
 			</li>
 			<!-- 호흡 능력 증가 -->
 			<li>
 				<capacity>BloodFiltration</capacity>
-				<offset>9</offset>
+				<offset>1</offset>
 			</li>
 			<!-- 혈액 여과 능력 증가 -->
 			<li>
 				<capacity>BloodPumping</capacity>
-				<offset>9</offset>
+				<offset>1</offset>
 			</li>
 			<!-- 혈액 펌프 능력 증가 -->
 			<li>
 				<capacity>Metabolism</capacity>
-				<offset>9</offset>
+				<offset>1</offset>
 			</li>
 			<!-- 대사 능력 증가 -->
 		</capMods>
