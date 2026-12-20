@@ -15,41 +15,61 @@
 			<displayName>Biotech</displayName>
 		</li>
 	</modDependencies>
-	<description>from https://steamcommunity.com/sharedfiles/filedetails/?id=3820611279
+	<description>Cheat Genes adds 281 selectable cheat genes for creating custom xenotypes and xenogerms in the Biotech gene editor. Every gene is optional, manually selected, and organized into clearly named "Cheat:" categories.
 
-Lilly Add
-- Carrying Capacity +9999
-- Carrying Capacity +99
-- Carrying Capacity +9
-- Caravan Carrying Capacity +9999
-- Caravan Carrying Capacity +999
-- Caravan Carrying Capacity +99
-- Caravan Carrying Capacity +9
-- god2 gene
+GENE CATALOG
 
+1. PRESETS (8)
+Ready-made gene packages: Speedster, Strongman, Invulnerable, God, God 2, Super-Duper Psychic, Technomancer, and Kraltech Nanite Resistant. These combine multiple powerful effects so you can choose a complete build instead of selecting every stat separately.
 
-Cheat Genes adds around 275 overpowered genes for building custom xenotypes and xenogerms in the gene editor. Everything is optional, and every gene is sorted into a category starting with "Cheat:" so it is easy to find.
+2. GENE POINTS (4)
+Four gene-cost options (25, 50, 99, and 999) that reduce gene complexity and archite capsule cost while increasing metabolic efficiency.
 
-WHAT'S INCLUDED
-- Presets: Speedster, Strongman, Invulnerable, God, Super-Duper Psychic, Technomancer and Kraltech, with extra effects when Odyssey, Anomaly, Ideology, Kraltech or Vanilla Psycasts Expanded are loaded.
-- Gene Points: genes that give complexity, metabolism and archite room for your builds.
-- Yields &amp; Harvest: meat, leather, mining, plant harvest, drug harvest, animal gather, fishing and butchery, each in 2x, 3x, 4x and 10x tiers (one tier per stat).
-- Single-stat genes, grouped into Work Speed, Movement &amp; Carrying, Combat, Health &amp; Survival, Mind &amp; Social, Animals &amp; Hunting, and Psychic, Mech &amp; Anomaly.
-- Disable Needs and Immunities (diseases and injuries).
-- Modded Stats: Kraltech and Vanilla Expanded genes that only appear when that mod is loaded.
-Labels show the real value, for example "Move Speed +9", which most stats display in-game as +900%.
+3. YIELDS &amp; HARVEST (32)
+Eight independent yield genes, each available at 2x, 3x, 4x, and 10x: Animal Gather Yield, Butchery Flesh Efficiency, Drug Plant Harvest Yield, Fishing Yield, Leather Amount, Meat Amount, Mining Yield, and Plant Harvest Yield. Choose the tier for each yield stat.
 
-REQUIREMENTS
-- Biotech.
-- Supports RimWorld 1.4 to 1.7.
-- Genes that use Royalty, Ideology, Anomaly, Odyssey or other mod content only load when that content is active.
+4. WORK SPEED
+Animal gathering; flesh and mechanoid butchery; cleaning; construction speed and success; cooking; deep drilling; drug cooking and synthesis; filth reduction; fishing; building repair success; general labor and global work speed; hacking speed and stealth; mining; piloting; plant work; pruning; reading; research; smelting; and smoothing.
 
-KNOWN ISSUES
-- Technomancer: only add it after the pawn is a mechanitor with the mech upgrade chips, or the game can freeze.
-- God and Super-Duper Psychic have huge psychic sensitivity, so psychic mood penalties are huge. Both also get a very low mental break threshold so those pawns do not snap.
-- Cheat yields can flood the map with items. Use the lower tiers if performance suffers.
+5. MOVEMENT &amp; CARRYING
+Movement and crawl speed, door opening, caravan speed and riding speed, flight cooldown and maximum flight time, jump range, and trap avoidance. Carrying Capacity is available at +9, +99, +999, and +9999. Caravan Carrying Capacity is also available at +9, +99, +999, and +9999.
 
-CREDITS
-Based on Cheat Genes by antisocialian. Updated for 1.7, reorganized and expanded by dunforgor.</description>
-	<modVersion>1.0.18</modVersion>
+6. COMBAT
+Melee damage, armor penetration, hit chance, dodge chance, and cooldown; aiming delay; sharp, blunt, and heat armor; incoming damage reduction; stagger duration; suppression power; mortar miss radius; and ranged shooting accuracy. Ranged genes cover long, medium, short, and touch ranges, pawn accuracy, and indoor/outdoor accuracy modifiers for different lighting conditions.
+
+7. HEALTH &amp; SURVIVAL
+Injury healing, immunity gain, lifespan, pain-shock threshold, fertility, comfortable temperature limits, toxicity and vacuum resistance, EMP resistance, flammability, food-poisoning chance, eating speed, raw nutrition, foraged nutrition, rest rate, hemogen gain, and medical operation speed, surgery success, tending speed, and tending quality. Biosculpter and growth-vat occupant speed are included as well.
+
+8. MIND &amp; SOCIAL
+Arrest success, certainty loss, drug sale value, global learning, learning rate, joy fall rate, mental-break threshold, negotiation ability, pawn beauty, slave suppression fall rate, social ideology spread, social impact, and trade price improvement.
+
+9. ANIMALS &amp; HUNTING
+Animal product sale improvement, animal learning, animal bonding chance, hunting stealth, taming chance, training chance, and wildness.
+
+10. PSYCHIC, MECH &amp; ANOMALY
+Psychic sensitivity, meditation focus and plant-growth bonuses, psychic entropy gain, maximum and recovery, psychic ritual quality, entity study rate, study efficiency, containment strength, and mechanoid upgrades: bandwidth, control groups, subcore encoding, forming speed, mech work speed, remote repair distance, remote shield distance and energy, and repair speed.
+
+11. MODDED STATS
+Optional genes for supported mods: Kraltech nanite, radiation, toxin, and rage-virus resistance (including environmental resistance); Vanilla Expanded Framework melee and ranged attack damage/speed; Vanilla Psycasts Expanded psyfocus cost and psychic entropy minimum; Vanilla Cooking Expanded food improvement and condiment chance; Vanilla Expanded Fishing fishing-luck offset; Tweaks Galore stonecutting speed; and Vanilla Books Expanded writing speed. These genes appear only when their required mod is active.
+
+12. DISABLE NEEDS (14)
+Remove individual needs: Rest, Food, Joy, Beauty, Comfort, Outdoors, Indoors, Drug Desire, Room Size, Deathrest, Kill Thirst, Learning, Play, and Suppression.
+
+13. IMMUNITIES (53)
+Separate genes prevent listed diseases, injuries, and conditions, including Alzheimer's, asthma, bad back, bites, blindness, blood loss and blood rot, bruises, burns, carcinoma, cataracts, chemical burns and chemical damage, cirrhosis, cracks, crushes, cuts, dementia, eye irritants, frostbite, gunshots, gut worms, hearing loss, heart conditions, hypothermia, infant illness, infections, lung rot, malaria, missing body parts, muscle parasites, plague, resurrection psychosis, scaria, mechanites, sleeping sickness, sterilization, trauma savant, and wound infection.
+
+NOTES &amp; COMPATIBILITY
+- Requires the Biotech DLC. Supports RimWorld 1.4, 1.5, 1.6, and 1.7.
+- Genes that use Royalty, Ideology, Anomaly, Odyssey, or third-party mod stats only take effect when the relevant DLC or mod is loaded.
+- Gene labels display their actual offsets (for example, "Move Speed +9"). Many percentage-based stats are displayed by the game multiplied by 100, so +9 may appear as +900%.
+- Technomancer should only be added after the pawn has become a mechanitor and the required mech upgrade chips are installed. Adding it too early can freeze the game.
+- God and Super-Duper Psychic have extremely high psychic sensitivity. Psychic mood penalties can therefore become severe; their very low mental-break threshold is intended to prevent those pawns from breaking.
+- High yield values, especially when combined with powerful presets, can produce huge piles of resources. Use lower yield tiers if map clutter, performance, or colony wealth becomes a problem.
+
+CREDITS &amp; SOURCE
+This version is based on Cheat Genes by antisocialian, with the 1.7 fork and expansion by dunforgor. Lilly additions include God 2 and expanded pawn/caravan carrying-capacity options.
+Steam Workshop source (ID 3820611279): https://steamcommunity.com/sharedfiles/filedetails/?id=3820611279
+Original upstream mod: https://steamcommunity.com/sharedfiles/filedetails/?id=3080912316
+Source code: https://github.com/RimWorldLilly/Cheat-Genes-By-Lilly</description>
+	<modVersion>1.0.19</modVersion>
 </ModMetaData>
