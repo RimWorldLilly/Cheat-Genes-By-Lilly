@@ -2,6 +2,7 @@
 <ModMetaData>
 	<name>Cheat Genes By Lilly</name>
 	<author>Lilly</author>
+  <url>https://github.com/RimWorldLilly/Cheat-Genes-By-Lilly</url>
 	<packageId>Lilly.cheatgenes</packageId>
   <modIconPath>Lilly_64</modIconPath>
 	<supportedVersions>
